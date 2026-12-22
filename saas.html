@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solo SaaS · Anton Rodzevich</title>
+<meta name="description" content="A live SaaS run by one person, with all code written by agent pipelines: 138 of 139 stories built unattended in seven weeks.">
+<link rel="stylesheet" href="assets/site.css">
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="me" href="index.html">Anton Rodzevich</a>
+<nav aria-label="Pages"><a href="index.html">Overview</a><a href="factory.html">QA factory</a><a href="saas.html" aria-current="page">Solo SaaS</a><a href="index.html#contact">Contact</a></nav>
+</div></header>
+<main><div class="wrap">
+
+<div class="head">
+<div>
+<p class="kicker rv">Personal product · 2026</p>
+<h1 class="rv">A live SaaS where agents write all the code</h1>
+</div>
+<p class="lead rv">A personal web app in production. One person covers requirements, testing, design and operations. Code is written and checked by pipelines, each working a level above the previous: a story, an epic, the whole backlog.</p>
+</div>
+
+<section>
+<h2 class="rv">How a story gets built</h2>
+<div class="run rv">
+<div class="loop" data-loop>
+<div class="st"><span class="who">Requirements</span><span class="nm">Spec, locked</span></div>
+<div class="st"><span class="who">Requirements</span><span class="nm">Stories</span></div>
+<div class="st"><span class="who">Code</span><span class="nm">Harden</span></div>
+<div class="st"><span class="who">Code</span><span class="nm">Build</span></div>
+<div class="st"><span class="who">Code</span><span class="nm">Break</span></div>
+<div class="st"><span class="who">Script</span><span class="nm">Done</span></div>
+</div>
+<p class="loopnote">A story moves through the code factory.</p>
+</div>
+<div class="grid g4" style="margin-top:1rem">
+<div class="card rv"><div class="lbl">Before any code</div><h3>Requirements are locked</h3><p>Every requirement lives in the repository with an id and a status. A driver splits a locked spec into stories, and a gate script checks each story before it can be built.</p></div>
+<div class="card rv"><div class="lbl">Level 1 · a story</div><h3>The code factory</h3><p>Harden, build, break. A separate agent attacks the feature against its acceptance criteria. A script that reads the evidence closes the story, never the model that wrote the code.</p></div>
+<div class="card rv"><div class="lbl">Level 2 · an epic</div><h3>The orchestrator</h3><p>One command takes an epic from spec to built stories, running code factories in parallel lanes on separate worktrees.</p></div>
+<div class="card rv"><div class="lbl">Level 3 · the backlog</div><h3>The supervisor</h3><p>It chains epics. When a run fails it finds the cause, retries, waits out limits or switches model. It asks for a person only when a product decision is needed.</p></div>
+</div>
+</section>
+
+<section class="split">
+
+<div class="rv">
+<h2>Seven weeks of unattended runs</h2>
+<p class="small" style="margin:-.5rem 0 1rem">Nov 2 – Dec 20, 2026</p>
+<div class="nums">
+<div class="hot"><b><span data-count="138">138</span> <i>of</i> 139</b>stories closed</div>
+<div><b>97.3%</b>of <span data-count="1491">1,491</span> agent sessions finished OK</div>
+<div><b>~<span data-count="282">282</span> <i>h</i></b>of agent work</div>
+<div><b>~<span data-count="63">63</span> <i>min</i></b>median per story</div>
+</div>
+</div>
+
+<div class="rv">
+<h2>Same kind of feature, built twice</h2>
+<p style="color:var(--muted);margin-bottom:1rem">In July with an early orchestrator. In August with locked requirements, one role per chat and the break step.</p>
+<div class="bars">
+<div class="bar"><div class="t">Bugs found after agents reported "done"<span>107 → 23</span></div><div class="r"><span>July</span><i style="--w:100%"></i></div><div class="r"><span>August</span><i class="a" style="--w:21%"></i></div></div>
+<div class="bar"><div class="t">Stories spent on bug fixing<span>35 → 7</span></div><div class="r"><span>July</span><i style="--w:100%"></i></div><div class="r"><span>August</span><i class="a" style="--w:20%"></i></div></div>
+<div class="bar"><div class="t">Human messages to agents<span>1,087 → 740</span></div><div class="r"><span>July</span><i style="--w:100%"></i></div><div class="r"><span>August</span><i class="a" style="--w:68%"></i></div></div>
+</div>
+<p class="small" style="margin-top:.8rem">The August build reused a library written for the July one, so part of the gain comes from that.</p>
+</div>
+
+<div class="rv">
+<h2>What it adds up to</h2>
+<ul class="plain">
+<li><b>~246k lines</b> of TypeScript, 146 API routes, 44 database migrations.</li>
+<li><b>145 Playwright</b> end-to-end specs and about 60 gate scripts that decide whether a stage is done.</li>
+<li><b>Operations included:</b> a VPS, backups and a tested restore.</li>
+<li><b>~360 hours</b> of human time and under $100 in subscriptions for the first 358 stories, as of October 2026.</li>
+</ul>
+<p class="small" style="margin-top:.8rem">Counts come from the repository, the backlog, the defect log and agent transcripts.</p>
+</div>
+
+</section>
+
+</div></main>
+<footer id="contact"><div class="wrap">
+<div><h3>Anton Rodzevich</h3><p class="small">Helsinki, Finland. Open to relocation with visa sponsorship.</p></div>
+<div class="links">
+<a class="btn main" href="mailto:rodzevich.a.k@gmail.com">rodzevich.a.k@gmail.com</a>
+<a class="btn" href="https://www.linkedin.com/in/arodzevich">LinkedIn</a>
+<a class="btn" href="https://github.com/heatdance">GitHub</a>
+</div>
+</div></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

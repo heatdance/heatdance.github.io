@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anton Rodzevich · Quality Engineering Lead</title>
+<meta name="description" content="Quality Engineering Lead in Helsinki. QA lead on fintech trading platforms; builds AI agent pipelines with human quality gates.">
+<link rel="stylesheet" href="assets/site.css">
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="me" href="index.html">Anton Rodzevich</a>
+<nav aria-label="Pages"><a href="index.html" aria-current="page">Overview</a><a href="factory.html">QA factory</a><a href="saas.html">Solo SaaS</a><a href="index.html#contact">Contact</a></nav>
+</div></header>
+<main><div class="wrap">
+
+<div class="head">
+<div>
+<p class="kicker rv">Quality Engineering Lead · Helsinki</p>
+<h1 class="rv">Anton Rodzevich</h1>
+<p class="lead rv">QA lead for a team of up to 10 on fintech trading platforms. Since April 2026 the main engineering work has been pipelines where AI agents write tests and code, and a script or a person decides whether the result is accepted.</p>
+</div>
+<div class="nums rv">
+<div><b><span data-count="8">8</span> <i>yrs</i></b>in QA</div>
+<div><b>3+ <i>yrs</i></b>leading a team</div>
+<div><b><i>up to</i> 10</b>QA engineers in the team</div>
+<div><b>40+</b>services in the released platform</div>
+</div>
+</div>
+
+<section>
+<h2 class="rv">Built in 2026</h2>
+<div class="grid g3">
+
+<a class="card rv" href="factory.html" id="qa-factory">
+<div class="lbl">Work · fintech trading platform</div>
+<h3>QA factory: shift left in practice</h3>
+<p>With the factory a QA engineer works as a quality analyst: decides what has to be true, reviews the scenarios before any code exists, and approves at three gates. The routine goes to agents: writing cases, walking the build, automating the tests, comparing everything at the end.</p>
+<div class="mini" aria-hidden="true"><i class="g" style="--n:0"></i><i style="--n:1"></i><i class="g" style="--n:2"></i><i style="--n:3"></i><i style="--n:4"></i><i class="g" style="--n:5"></i><i style="--n:6"></i><i style="--n:7"></i><i style="--n:8"></i><i class="g" style="--n:9"></i></div>
+<p><b>The factory runs the whole process and calls a code factory as one of its steps, so quality decisions are made before the code, not after it.</b></p>
+<span class="more">The three levels, step by step</span>
+</a>
+
+<a class="card rv" href="saas.html" id="solo-saas">
+<div class="lbl">Personal product</div>
+<h3>A live SaaS where agents write all the code</h3>
+<p>The harness was not designed once. It was changed in small steps between July and December 2026: locked requirements, one role per chat, a separate break step, gate scripts. Each change showed up in the defect counts.</p>
+<div class="tl">
+<div><span>July</span><b data-count="107">107</b>bugs found after "done"</div>
+<div><span>August</span><b data-count="23">23</b>on a comparable feature</div>
+<div class="hot"><span>Nov – Dec</span><b>138 <i>of</i> 139</b>stories closed unattended</div>
+</div>
+<span class="more">What changed between the steps</span>
+</a>
+
+<div class="card rv" id="ci">
+<div class="lbl">Work · CI and orchestration</div>
+<h3>The infrastructure around the agents</h3>
+<p>Getting an agent to write a test is the easy part now. The work is in what surrounds it: triggers, queues, checks and reports that let a team use it every day.</p>
+<ul class="kv">
+<li><b>TeamCity</b>A 12-step pipeline of headless agents, with a verifier after every step</li>
+<li><b>Jira</b>A comment on a ticket starts a run; the result comes back as a comment</li>
+<li><b>n8n, Slack</b>A bot queues smoke runs and posts the report in the thread</li>
+<li><b>Reporting</b>Screenshot evidence per step, JSON and Markdown summaries, cost per step, a failure report only when a run fails</li>
+<li><b>Operations</b>A rollout log of 18 incidents, each with cause and fix</li>
+</ul>
+</div>
+
+</div>
+</section>
+
+<section id="leadership" class="role">
+<div class="rv">
+<h2>The role</h2>
+<dl class="spec">
+<dt>Team</dt><dd>Up to 10 QA engineers</dd>
+<dt>Platform</dt><dd>40+ Java services with web, mobile and desktop clients, five test environments</dd>
+<dt>Releases</dt><dd>Go/no-go decision on tagged builds</dd>
+<dt>Quality policy</dt><dd>Escaped-defect tracking, incident root cause analysis, QA postmortems at department level</dd>
+<dt>Hiring</dt><dd>Interview grading system used for 20+ QA hires across the company; onboarding for QA, PMs, developers and support</dd>
+<dt>AI adoption</dt><dd>First use of agents in daily QA work in the company; the harness is published internally and reused by other QA teams</dd>
+<dt>Certificates, talks</dt><dd>ISTQB CTAL-TA and CTFL; PSTQB Conference 2024, "Testing the Requirements"</dd>
+</dl>
+</div>
+<div class="rv">
+<h2>An example: the escaped-defects metric</h2>
+<div class="card">
+<ol class="trace">
+<li><span>Reported</span>The BI dashboard showed 34–39% of defects escaping to the client.</li>
+<li><span>Cause</span>The query counted deliveries to test environments as deliveries to the client.</li>
+<li><span>Recount</span>The real monthly rate was 4–14%, about 8% for July–October.</li>
+<li><span>Outcome</span>A one-page analysis went to the department, and the metric definition was changed.</li>
+</ol>
+<div class="bars" style="margin-top:1rem"><div class="bar"><div class="t">Escaped defects, upper bound<span>39% → 14%</span></div><div class="r"><span>Dashboard</span><i style="--w:100%"></i></div><div class="r"><span>Recount</span><i class="a" style="--w:36%"></i></div></div></div>
+</div>
+<p class="small" style="margin-top:.8rem">Client and product names are left out on this site.</p>
+</div>
+</section>
+
+</div></main>
+<footer id="contact"><div class="wrap">
+<div><h3>Anton Rodzevich</h3><p class="small">Helsinki, Finland. Open to relocation with visa sponsorship.</p></div>
+<div class="links">
+<a class="btn main" href="mailto:rodzevich.a.k@gmail.com">rodzevich.a.k@gmail.com</a>
+<a class="btn" href="https://www.linkedin.com/in/arodzevich">LinkedIn</a>
+<a class="btn" href="https://github.com/heatdance">GitHub</a>
+</div>
+</div></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

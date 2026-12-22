@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QA factory · Anton Rodzevich</title>
+<meta name="description" content="A QA pipeline of AI agents with three human gates, built around a code factory. One feature measured: 33 scenarios, 11 autotests, 14.6 hours, 1.8 of them human.">
+<link rel="stylesheet" href="assets/site.css">
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="me" href="index.html">Anton Rodzevich</a>
+<nav aria-label="Pages"><a href="index.html">Overview</a><a href="factory.html" aria-current="page">QA factory</a><a href="saas.html">Solo SaaS</a><a href="index.html#contact">Contact</a></nav>
+</div></header>
+<main><div class="wrap">
+
+<div class="head">
+<div>
+<p class="kicker rv">Work · fintech trading platform · 2026</p>
+<h1 class="rv">QA factory: a foreman for delivery</h1>
+</div>
+<p class="lead rv">A code factory automates one step, writing the change. Deciding what to check, reviewing, testing the build, automating the tests and comparing everything at the end stay manual. The QA factory works one level above: it runs the whole process and calls a code factory as one of its steps. Designed and built single-handedly.</p>
+</div>
+
+<section>
+<h2 class="rv">The same process at three levels</h2>
+<div class="run rv l3" data-levels>
+<div class="tabs" role="tablist" aria-label="Level of automation">
+<button type="button" role="tab">1 · By hand</button>
+<button type="button" role="tab">2 · With a code factory</button>
+<button type="button" role="tab">3 · With the QA factory</button>
+</div>
+<div class="foreman"><b>QA factory</b>plans the run, hands each step to the right agent, checks what comes back, stops at the gates</div>
+<div class="strip">
+<button type="button" class="st" data-k="gate"><span class="who">Person</span><span class="nm">Intake</span><span class="d">The factory reads the ticket, the spec and the existing coverage and proposes a scope. A person confirms it. Nothing starts before that.</span></button>
+<button type="button" class="st" data-k="qa"><span class="who">Person</span><span class="nm">Scenarios</span><span class="d">Agents turn the requirement into scenarios and checks: what the rule is, what gets saved, what each screen shows.</span></button>
+<button type="button" class="st" data-k="gate"><span class="who">Person</span><span class="nm">Review</span><span class="d">A person reviews the scenarios. From here they are the definition of done for every later step.</span></button>
+<button type="button" class="st" data-k="qa"><span class="who">Person</span><span class="nm">Tests first</span><span class="d">Acceptance tests are written before the change and must fail on the current code. Then they are frozen, so the code cannot pass by editing the tests.</span></button>
+<button type="button" class="st" data-k="code"><span class="who">Person</span><span class="nm">Code</span><span class="d">The factory calls a code factory and waits for the result. For the foreman this is one step with an input and an output, like any other.</span></button>
+<button type="button" class="st" data-k="gate"><span class="who">Person</span><span class="nm">Sign-off</span><span class="d">A person looks at the diff and the test results and accepts the change.</span></button>
+<button type="button" class="st" data-k="qa"><span class="who">Person</span><span class="nm">Walk the build</span><span class="d">An agent runs every scenario in the UI of the new build, as a tester would, and saves a screenshot after each step.</span></button>
+<button type="button" class="st" data-k="qa"><span class="who">Person</span><span class="nm">Autotests</span><span class="d">The walk becomes Playwright tests. They run without AI, so a failure means the product changed.</span></button>
+<button type="button" class="st" data-k="qa"><span class="who">Person</span><span class="nm">Manual cases</span><span class="d">Cases a tester or the client can run by hand, written from the same scenarios.</span></button>
+<button type="button" class="st" data-k="gate"><span class="who">Person</span><span class="nm">Cross-check</span><span class="d">Autotests and manual cases are compared with the scenarios one by one. Mismatches become questions for the team.</span></button>
+</div>
+<div class="now">
+<div class="txtbox"><h3></h3><p></p></div>
+<div class="total"><button type="button" class="replay">Play</button></div>
+</div>
+<template><h3>Level 1. Every step is a person's work</h3><p>Ten steps, each done by hand by whoever has time. What gets checked depends on that person and that week.</p></template>
+<template><h3>Level 2. A code factory takes one step</h3><p>An agent pipeline writes the change and its unit tests. Someone still has to say what "done" means before it runs, and check the result on a real build after it.</p></template>
+<template><h3>Level 3. The QA factory runs the process</h3><p>It owns the order of steps and the state of the run. Agents do the work, the code factory is one of them, and a person keeps three decisions. Click a step to see what happens in it.</p></template>
+</div>
+</section>
+
+<section>
+<h2 class="rv">What a foreman adds over separate agents</h2>
+<div class="grid g4">
+<div class="card rv"><h3>"Done" is fixed before the code</h3><p>Scenarios are agreed first. Acceptance tests are written from them, shown to fail, and frozen. The code factory then works against a target it cannot move.</p></div>
+<div class="card rv"><h3>Nobody checks their own work</h3><p>The agent that walks the build is not the one that wrote the change. The cross-check compares every test and case with the scenarios, not with the code.</p></div>
+<div class="card rv"><h3>Gates sit outside the model</h3><p>Three approvals belong to a person and are enforced by the runner. An agent has no way to approve its own step.</p></div>
+<div class="card rv"><h3>The run has a state</h3><p>The runner knows which step is next, survives a closed session, waits out rate limits and resumes. Defects, change requests and features each have their own route.</p></div>
+</div>
+</section>
+
+<section>
+<h2 class="rv">An example run</h2>
+<div class="funnel rv">
+<div><b data-count="33">33</b>scenarios from one requirement</div>
+<div><b data-count="75">75</b>checks agreed before any code</div>
+<div><b><span data-count="11">11</span> <i>+</i> <span data-count="23">23</span></b>autotests and manual cases</div>
+<div class="hot"><b data-count="2">2</b>defects found that green unit tests had missed</div>
+<div><b>1.8 <i>of</i> 14.6 h</b>was a person's time</div>
+</div>
+</section>
+
+<section class="split">
+
+<div class="rv">
+<h2>The code factory inside</h2>
+<p style="color:var(--muted)">The step called "Code" is a pipeline of its own. The one behind the solo SaaS takes a story through harden, build and break, and a script decides whether it is done. To the QA factory it is a single call.</p>
+<p style="margin-top:.8rem"><a href="saas.html">How that code factory works</a></p>
+</div>
+
+<div class="rv">
+<h2>A shared UI map</h2>
+<p style="color:var(--muted);margin-bottom:.7rem">Autotests and manual cases reuse a map of the UI recorded during walks. Same task and model, with and without it:</p>
+<div class="bars">
+<div class="bar"><div class="t">Time, minutes<span>8.3 → 3.9</span></div><div class="r"><span>No map</span><i style="--w:100%"></i></div><div class="r"><span>With map</span><i class="a" style="--w:47%"></i></div></div>
+<div class="bar"><div class="t">Browser steps<span>28 → 15</span></div><div class="r"><span>No map</span><i style="--w:100%"></i></div><div class="r"><span>With map</span><i class="a" style="--w:54%"></i></div></div>
+</div>
+</div>
+
+<div class="rv">
+<h2>Where it stops</h2>
+<ul class="plain">
+<li><b>It extends a product.</b> It needs a ticket and a spec. It does not design a system from one sentence.</li>
+<li><b>Throughput.</b> Token cost limits it to a few mid-sized features a week on one model plan.</li>
+<li><b>Context.</b> No agent holds the whole product spec at once, so the gates stay.</li>
+</ul>
+<p class="small" style="margin-top:.8rem">Client, product and ticket names are left out.</p>
+</div>
+
+</section>
+
+</div></main>
+<footer id="contact"><div class="wrap">
+<div><h3>Anton Rodzevich</h3><p class="small">Helsinki, Finland. Open to relocation with visa sponsorship.</p></div>
+<div class="links">
+<a class="btn main" href="mailto:rodzevich.a.k@gmail.com">rodzevich.a.k@gmail.com</a>
+<a class="btn" href="https://www.linkedin.com/in/arodzevich">LinkedIn</a>
+<a class="btn" href="https://github.com/heatdance">GitHub</a>
+</div>
+</div></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>
